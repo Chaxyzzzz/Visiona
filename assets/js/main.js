@@ -276,7 +276,7 @@ document.addEventListener('DOMContentLoaded', () => {
 
   // 7. Official Release & Download Status Modal Controller
   const VISIONA_RELEASE_CONFIG = {
-    githubOwner: 'Chaxyzzz',
+    githubOwner: 'Chaxyzzzz',
     githubRepo: 'Visiona',
     releaseTag: 'Visiona',
     isPublished: true,

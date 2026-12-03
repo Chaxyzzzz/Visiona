@@ -162,8 +162,8 @@ flowchart TD
 
 Kunjungi halaman distribusi resmi VISIONA atau portal rilis untuk memeriksa dan mengunduh paket yang tersedia:
 
-- **Website Resmi:** [https://chaxyzzz.github.io/Visiona/#unduh](https://chaxyzzz.github.io/Visiona/#unduh)
-- **GitHub Releases:** [https://github.com/Chaxyzzz/Visiona/releases](https://github.com/Chaxyzzz/Visiona/releases)
+- **Website Resmi:** [https://chaxyzzzz.github.io/Visiona/#unduh](https://chaxyzzzz.github.io/Visiona/#unduh)
+- **GitHub Releases:** [https://github.com/Chaxyzzzz/Visiona/releases](https://github.com/Chaxyzzzz/Visiona/releases)
 
 > Ketersediaan unduhan bergantung pada paket rilis yang benar-benar telah dipublikasikan. Jangan menganggap suatu platform tersedia hanya karena tercantum pada tabel.
 
@@ -182,8 +182,8 @@ Prinsip pengelolaan data yang dituju meliputi:
 
 Baca dokumen resmi berikut untuk mengetahui kebijakan dan ketentuan yang berlaku:
 
-- [Privacy Policy](https://chaxyzzz.github.io/Visiona/privacy.html)
-- [Terms & Conditions](https://chaxyzzz.github.io/Visiona/terms.html)
+- [Privacy Policy](https://chaxyzzzz.github.io/Visiona/privacy.html)
+- [Terms & Conditions](https://chaxyzzzz.github.io/Visiona/terms.html)
 
 *Penjelasan ini merangkum rancangan privasi aplikasi. Detail penyimpanan dan pemrosesan data harus mengikuti implementasi aktual serta isi dokumen kebijakan yang dipublikasikan.*
 
@@ -261,7 +261,7 @@ Developed by **Xodetech**
 
 Creator: **Zakky Mubaraq**
 
-[Official Website](https://chaxyzzz.github.io/Visiona/) · [GitHub Repository](https://github.com/Chaxyzzz/Visiona)
+[Official Website](https://chaxyzzzz.github.io/Visiona/) · [GitHub Repository](https://github.com/Chaxyzzzz/Visiona)
 
 <br>
 
