@@ -306,7 +306,7 @@ document.addEventListener('DOMContentLoaded', () => {
         title: 'Unduh VISIONA Clinic',
         releaseTag: 'Visiona-Clinic',
         fileName: 'VISIONA-Clinic-Setup.exe',
-        fileSizeText: 'Tersedia (Installer Windows)',
+        fileSizeText: 'Tersedia (Installer Windows · 94,8 MB)',
         isLocalReady: true,
         desc: 'Paket installer mandiri (NSIS) VISIONA Clinic untuk Windows 10/11 tersedia melalui GitHub Releases resmi.'
       },
@@ -314,7 +314,7 @@ document.addEventListener('DOMContentLoaded', () => {
         title: 'Unduh VISIONA Clinic',
         releaseTag: 'Visiona-Clinic',
         fileName: 'VISIONA-Clinic-Setup.exe',
-        fileSizeText: 'Tersedia (Installer Windows)',
+        fileSizeText: 'Tersedia (Installer Windows · 94,8 MB)',
         isLocalReady: true,
         desc: 'Paket installer mandiri (NSIS) VISIONA Clinic untuk Windows 10/11 tersedia melalui GitHub Releases resmi.'
       },
@@ -322,7 +322,7 @@ document.addEventListener('DOMContentLoaded', () => {
         title: 'Unduh VISIONA Clinic Portable',
         releaseTag: 'Visiona-Clinic',
         fileName: 'VISIONA-Clinic-Portable.exe',
-        fileSizeText: 'Tersedia (Portable Windows)',
+        fileSizeText: 'Tersedia (Portable Windows · 91,5 MB)',
         isLocalReady: true,
         desc: 'Aplikasi portabel mandiri VISIONA Clinic untuk Windows 10/11 (tanpa instalasi) tersedia melalui GitHub Releases resmi.'
       },
